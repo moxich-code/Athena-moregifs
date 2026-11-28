@@ -2,7 +2,7 @@
 Custom firmware for KBDfans Athena75 keyboard **(hotswap RGB PCB)** that adds more GIF slots
 
 
-Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena 75** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
+Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena 75 (HOTSWAP RGB PCB)** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
 You can probably mod the firmware even more to be able to skip all the .uf2 conversion and just upload .gif files directly on it, but this mod is easy as pie and takes less than 5 minutes.
 I've tried to get even more GIF slots into it, but 70% of the converted gifs that I use end up just a bit under 1536kb when converted to .uf2 and increasing the amount of gifs decreases the size and frame limit even more.
 
