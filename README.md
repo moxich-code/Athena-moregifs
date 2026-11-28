@@ -6,7 +6,7 @@ Custom patched RP2040 firmwares and matching web converters for the **KBDfans At
 You can probably mod the firmware even more to be able to skip all the .uf2 conversion and just upload .gif files directly on it, but this mod is easy as pie and takes less than 5 minutes.
 I've tried to get even more GIF slots into it, but 70% of the converted gifs that I use end up just a bit under 1536kb when converted to .uf2 and increasing the amount of gifs decreases the size and frame limit even more.
 
-> **Disclaimer:** Flashing custom firmware is done at your own risk. Always keep `athena_stock_fw.uf2` handy so you can revert to factory firmware at any time.
+> **Disclaimer:** Flashing custom firmware is done at your own risk. Always keep `athena_stock_fw.uf2` handy so you can revert to factory firmware at any time. **Only tested on hotswap rgb version.**
 
 ---
 
