@@ -1,4 +1,4 @@
-# Athena75-moregifs
+# Athena-moregifs
 Custom firmware for KBDfans Athena75/Athena1800 keyboards **(hotswap RGB PCB)** that adds more GIF slots
 
 
