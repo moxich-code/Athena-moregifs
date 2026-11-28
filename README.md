@@ -20,6 +20,8 @@ Open the converter matching the firmware flashed on your keyboard:
 ## Slot Overview & Size Limits
 
 The Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantum Painter (`QGF`) frames (`32 KB` per frame).
+Stock firmware allocates 1024kb for GIF0 (capslock) and 2048kb for each one of the other 5 gifs. On top of that there were another unused 2048kb of memory.
+Mods just rearrange the amount of memory reserved for each gif slot either to 1024kb or 768kb and modify the wrap around to 11 and 15.
 
 | Firmware Version | Total Slots | Caps Lock / Typing | Standard Cycle Slots | Flash Size / Slot | Max `.uf2` File Size | Max Frames |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
