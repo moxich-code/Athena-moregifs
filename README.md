@@ -10,8 +10,8 @@ Custom patched RP2040 firmwares and matching web converters for the **KBDfans At
 
 ## Live Web Converters
 Open the converter matching the firmware flashed on your keyboard:
-* **[Open 11-Slot GIF Converter (`GIF0`–`GIF10`)](https://github.io)** — *Recommended (1 MB / slot, up to 31 frames)*
-* **[Open 15-Slot GIF Converter (`GIF0`–`GIF14`)](https://github.io)** — *768 KB / slot, up to 23 frames*
+* **[Open 11-Slot GIF Converter (`GIF0`–`GIF10`)](https://moxich-code.github.io/Athena75-moregifs/athena_11slots.html)** — *Recommended (1 MB / slot, up to 31 frames)*
+* **[Open 15-Slot GIF Converter (`GIF0`–`GIF14`)](https://moxich-code.github.io/Athena75-moregifs/athena_15slots.html)** — *768 KB / slot, up to 23 frames*
 
 ## Direct Firmware Downloads
 * **[Download `athena_11slots_fw.uf2`](https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_11slots_fw.uf2)** — 11 Slots (`GIF0`–`GIF10`)
