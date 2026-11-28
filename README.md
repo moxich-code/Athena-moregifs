@@ -63,4 +63,4 @@ Athena keyboards use a single **RP2040** with **16 MB (`128 Mb`)** of XIP SPI fl
 
 ## Credits
 * Original web converter and Vial-QMK port by [OpenKBD](https://openkbd.github.io).
-* Keyboards by [KBDfans](https://kbdfans.com)
+* Keyboard design by [KBDfans](https://kbdfans.com)
