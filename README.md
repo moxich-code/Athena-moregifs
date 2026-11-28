@@ -18,7 +18,7 @@ The Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantu
 Stock firmware allocates 1024kb for GIF0 (capslock) and 2048kb for each one of the other 5 gifs. On top of that there were another unused 2048kb of memory.
 Considering that all GIFs are displayed on a 0.8 inch 128x128 LCD screen, allocating this much space for each slot felt wasteful.
 Mods just rearrange the memory table to 1024kb or 768kb per slot and modify the wrap around to 10 and 14.
-Total amount of memory you can work with is 12,288kb. You can add more GIF slots by optimising memory table relative to the size of each GIF in your collection by creating custom sized slots.
+Total amount of usable memory is 12,288kb. You can add more GIF slots by optimising memory table relative to the size of each GIF in your collection by creating custom sized slots.
 
 | Firmware Version | Total Slots | Caps Lock / Typing | Standard Cycle Slots | Flash Size / Slot | Max `.uf2` File Size | Max Frames |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
