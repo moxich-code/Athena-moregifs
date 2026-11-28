@@ -23,7 +23,7 @@ The Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantu
 
 | Firmware Version | Total Slots | Caps Lock / Typing | Standard Cycle Slots | Flash Size / Slot | Max `.uf2` File Size | Max Frames |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Stock** | 6 | `GIF0`, `GIF1` | `GIF2` – `GIF5` | 1 MB – 2 MB | 2,048 KB – 4,096 KB | 30 / 62 |
+| **Stock** | 6 | `GIF0`, `GIF1` | `GIF2` – `GIF5` | 1 MB – 2 MB | 2,048 KB – 4,096 KB | 31 / 62 |
 | **11-Slot Mod** | 11 | `GIF0`, `GIF1` | `GIF2` – `GIF10` | **1,024 KB** | **2,048 KB** | **31** |
 | **15-Slot Mod** | 15 | `GIF0`, `GIF1` | `GIF2` – `GIF14` | **768 KB** | **1,536 KB** | **23** |
 
