@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Athena 75 — Multi-Slot GIF Firmware & Converters</title>
+  <title>Athena 75 / 1800 — Multi-Slot GIF Firmware & Converters</title>
   <style>
     :root {
       --bg: #0f1117;
@@ -31,7 +31,7 @@
     .top-links { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
     .btn {
       display: inline-block;
-      padding: 0.6rem 1.1rem;
+      padding: 0.65rem 1.25rem;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
@@ -70,7 +70,7 @@
     .card h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
     .card p { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.2rem; }
     .card ul { padding-left: 1.1rem; margin: 0 0 1.25rem; color: var(--muted); font-size: 0.9rem; }
-    .card-actions { display: flex; flex-direction: column; gap: 0.5rem; }
+    .card-actions { display: flex; flex-direction: column; }
     .card-actions .btn { text-align: center; }
     .note {
       background: var(--card);
@@ -87,10 +87,14 @@
 <body>
   <div class="container">
     <header>
-      <h1>Athena 75 — Multi-Slot GIF Mod</h1>
+      <h1>Athena 75 & 1800 — Multi-Slot GIF Mod</h1>
       <p class="subtitle">
-        Get more GIF slots for Athena75.
+        Get 11 or 15 custom GIF slots on KBDfans Athena 75 and Athena 1800 keyboards (all PCB variants).
       </p>
+      <div class="top-links">
+        <a class="btn btn-primary" href="https://github.com/moxich-code/Athena-moregifs/releases/tag/2.0.0">Download Firmware (Release 2.0.0)</a>
+        <a class="btn btn-secondary" href="https://github.com/moxich-code/Athena-moregifs">View on GitHub</a>
+      </div>
     </header>
 
     <div class="grid">
@@ -108,7 +112,6 @@
         </div>
         <div class="card-actions">
           <a class="btn btn-primary" href="athena_11slots.html">Open 11-Slot Converter</a>
-          <a class="btn btn-secondary" href="https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_hotswap_rgb_11slots_fw.uf2">Download Firmware</a>
         </div>
       </div>
 
@@ -126,17 +129,16 @@
         </div>
         <div class="card-actions">
           <a class="btn btn-primary" href="athena_15slots.html">Open 15-Slot Converter</a>
-          <a class="btn btn-secondary" href="https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_hotswap_rgb_15slots_fw.uf2">Download Firmware</a>
         </div>
       </div>
     </div>
 
     <div class="note">
-      <strong>Quick Tip:</strong> Hold <strong>Esc</strong> while plugging in your Athena 75 to enter <code>BOOTSEL</code> mode (<code>RPI-RP2</code> drive). Always match the converter version to the firmware flashed on your keyboard, and keep <a href="https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_hotswap_rgb_stock_fw.uf2" style="color: var(--accent);">athena_stock_fw.uf2</a> to restore factory firmware anytime.
+      <strong>Quick Tip:</strong> Hold <strong>Esc</strong> while plugging in your keyboard to enter <code>BOOTSEL</code> mode (<code>RPI-RP2</code> drive). Always match the converter version to the firmware flashed on your keyboard, and keep the stock <code>.uf2</code> from the release to restore factory firmware anytime. <em>Note: Only tested on the Athena 75 Hotswap RGB PCB; Athena 1800 users can cycle GIFs via <code>LShift + RShift + G</code> or Vial.</em>
     </div>
 
     <footer>
-      Created by <a href="https://github.com">moxich-code</a> • Based on <a href="https://github.io">OpenKBD Athena Tools</a>
+      Created by <a href="https://github.com/moxich-code">moxich-code</a> • Based on <a href="https://github.io">OpenKBD Athena Tools</a>
     </footer>
   </div>
 </body>
