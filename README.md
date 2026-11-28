@@ -1,5 +1,5 @@
 # Athena75-moregifs
-Custom firmware for KBDfans Athena75 keyboard that adds more GIF slots
+Custom firmware for KBDfans Athena75 keyboard (hotswap RGB PCB) that adds more GIF slots
 
 
 Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena 75** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
