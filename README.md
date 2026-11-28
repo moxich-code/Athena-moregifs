@@ -1,8 +1,8 @@
 # Athena-moregifs
-Custom firmware for KBDfans Athena75/Athena1800 keyboards **(hotswap RGB PCB)** that adds more GIF slots
+Custom firmware for KBDfans Athena75/Athena1800 keyboards **(all pcb types)** that adds more GIF slots
 
 
-Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena (HOTSWAP RGB PCB)** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
+Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
 You can probably mod the firmware even more to be able to skip all the .uf2 conversion and just upload .gif files directly on it, but this mod is easy as pie and takes less than 5 minutes.
 I've tried to get even more GIF slots into it, but 70% of the converted gifs that I use end up just a bit under 1536kb when converted to .uf2 and increasing the amount of gifs decreases the size and frame limit even more.
 
@@ -19,7 +19,7 @@ Open the converter matching the firmware flashed on your keyboard:
 
 ## Slot Overview & Size Limits
 
-The Athena 75 stores animations as uncompressed 128×128 RGB565 QMK Quantum Painter (`QGF`) frames (`32 KB` per frame).
+The Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantum Painter (`QGF`) frames (`32 KB` per frame).
 
 | Firmware Version | Total Slots | Caps Lock / Typing | Standard Cycle Slots | Flash Size / Slot | Max `.uf2` File Size | Max Frames |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
