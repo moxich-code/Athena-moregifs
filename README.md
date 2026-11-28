@@ -17,8 +17,8 @@ Custom patched RP2040 firmwares and matching web converters for the **KBDfans At
 
 ### HTML GIF-to-UF2 Converters
 Each custom firmware uses a different flash memory layout, so **always use the matching HTML converter** for the firmware flashed on your keyboard:
-* **`athena_11slots.html`** — Use with `athena_11slots_fw.uf2`
-* **`athena_15slots.html`** — Use with `athena_15slots_fw.uf2`
+https://moxich-code.github.io/<repo-name>/athena_11slots.html
+https://moxich-code.github.io/<repo-name>/athena_15slots.html
 
 ---
 
