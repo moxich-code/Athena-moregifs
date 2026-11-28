@@ -3,6 +3,8 @@ Custom firmware for KBDfans Athena75 keyboard that adds more GIF slots
 
 
 Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena 75** that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip.
+You can probably mod the firmware even more to be able to skip all the .uf2 conversion and just upload .gif files directly on it. But this mod is easy as pie and keeps takes less than 5 minutes.
+I've tried to get even more GIF slots into it, but 70% of the converted gifs that I use end up more than 1024kb when converted to .uf2, so I decided to skip it.
 
 > **Disclaimer:** Flashing custom firmware is done at your own risk. Always keep `athena_stock_fw.uf2` handy so you can revert to factory firmware at any time.
 
@@ -46,8 +48,8 @@ The Athena 75 stores animations as uncompressed 128×128 RGB565 QMK Quantum Pain
 
 ### 2. Convert & Upload GIFs
 1. Open the matching HTML converter (e.g., **`athena_11slots.html`**) in any modern browser.
-2. Select a `.gif` file, adjust the 128×128 crop box, trim frames or enable **Halve Frame Rate** if needed, and click **Confirm Crop & Process**.
-3. Check the downloaded `.uf2` file size against the table above so it does not overwrite the next slot.
+2. Select a `.gif` file, crop and convert it to `.uf2` file.
+3. Check the downloaded `.uf2` file size against the table above (2048kb for 11 slots/1536kb for 15 slots) so it does not overwrite the next slot.
 4. Put the keyboard into `BOOTSEL` mode (hold **Esc** while plugging in) and drag the generated `.uf2` file onto the `RPI-RP2` drive.
 
 ### Restoring Stock Firmware
