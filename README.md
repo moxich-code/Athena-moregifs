@@ -51,7 +51,7 @@ Mods just rearrange the memory table to 1024kb or 768kb per gif and modify the w
 
 ### Restoring Stock Firmware
 1. Enter `BOOTSEL` mode (hold **Esc** while plugging in).
-2. Drag and drop **`_stock_fw.uf2`** onto the `RPI-RP2` drive.
+2. Drag and drop the corresponding **`_stock_fw.uf2`** onto the `RPI-RP2` drive.
 
 ---
 
