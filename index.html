@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athena 75 — Multi-Slot GIF Firmware & Converters</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181b24;
+      --border: #2a2f3d;
+      --text: #e6e8ee;
+      --muted: #9aa2b4;
+      --accent: #5b8cff;
+      --accent-hover: #4678f5;
+      --badge: #232838;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+    p.subtitle { color: var(--muted); margin: 0 auto 1.25rem; max-width: 600px; }
+    .top-links { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.6rem;
+    }
+    .card h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.2rem; }
+    .card ul { padding-left: 1.1rem; margin: 0 0 1.25rem; color: var(--muted); font-size: 0.9rem; }
+    .card-actions { display: flex; flex-direction: column; gap: 0.5rem; }
+    .card-actions .btn { text-align: center; }
+    .note {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer { text-align: center; margin-top: 2.5rem; font-size: 0.85rem; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Athena 75 — Multi-Slot GIF Mod</h1>
+      <p class="subtitle">
+        Expand your KBDfans Athena 75 LCD storage from 6 slots up to 11 or 15 custom GIF slots using the full 16 MB RP2040 flash chip.
+      </p>
+      <div class="top-links">
+        <a class="btn btn-primary" href="https://github.com">Download Firmware (.uf2)</a>
+        <a class="btn btn-secondary" href="https://github.com">View on GitHub</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge">RECOMMENDED</span>
+          <h2>11-Slot Version</h2>
+          <p>Best balance of slot count and animation length.</p>
+          <ul>
+            <li><strong>Slots:</strong> GIF0 – GIF10 (11 total)</li>
+            <li><strong>Flash / Slot:</strong> 1,024 KB (1 MB)</li>
+            <li><strong>Max .uf2 Size:</strong> 2,048 KB</li>
+            <li><strong>Max Frames:</strong> 31 frames</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="athena_11slots.html">Open 11-Slot Converter</a>
+          <a class="btn btn-secondary" href="https://github.com/download/athena_11slots_fw.uf2">Download Firmware</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">MORE SLOTS</span>
+          <h2>15-Slot Version</h2>
+          <p>Maximum capacity with full reboot persistence.</p>
+          <ul>
+            <li><strong>Slots:</strong> GIF0 – GIF14 (15 total)</li>
+            <li><strong>Flash / Slot:</strong> 768 KB</li>
+            <li><strong>Max .uf2 Size:</strong> 1,536 KB</li>
+            <li><strong>Max Frames:</strong> 23 frames</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="athena_15slots.html">Open 15-Slot Converter</a>
+          <a class="btn btn-secondary" href="https://github.com/download/athena_15slots_fw.uf2">Download Firmware</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Quick Tip:</strong> Hold <strong>Esc</strong> while plugging in your Athena 75 to enter <code>BOOTSEL</code> mode (<code>RPI-RP2</code> drive). Always match the converter version to the firmware flashed on your keyboard, and keep <a href="https://github.com/download/athena_stock_fw.uf2" style="color: var(--accent);">athena_stock_fw.uf2</a> to restore factory firmware anytime.
+    </div>
+
+    <footer>
+      Created by <a href="https://github.com">moxich-code</a> • Based on <a href="https://github.io">OpenKBD Athena Tools</a>
+    </footer>
+  </div>
+</body>
+</html>
