@@ -8,19 +8,17 @@ Custom patched RP2040 firmwares and matching web converters for the **KBDfans At
 
 ---
 
-## What's Included
+## Live Web Converters (GitHub Pages)
+Open the converter matching the firmware flashed on your keyboard—no download needed:
+* **[11-Slot GIF Converter (`GIF0`–`GIF10`)](https://github.io)** — *Recommended (1 MB / slot, up to 31 frames)*
+* **[15-Slot GIF Converter (`GIF0`–`GIF14`)](https://github.io)** — *768 KB / slot, up to 23 frames*
 
-### Firmware Files (`.uf2`)
-* **`athena_11slots_fw.uf2`** — **11 Slots (`GIF0`–`GIF10`)** | 1 MB per slot (up to **31 frames**) — *Recommended*
-* **`athena_15slots_fw.uf2`** — **15 Slots (`GIF0`–`GIF14`)** | 768 KB per slot (up to **23 frames**)
-* **`athena_stock_fw.uf2`** — **Stock Firmware (`GIF0`–`GIF5`)** | Original factory backup for easy restoration
 
-### HTML GIF-to-UF2 Converters
-Each custom firmware uses a different flash memory layout, so **always use the matching HTML converter** for the firmware flashed on your keyboard:
-
-https://moxich-code.github.io/Athena75-moregifs/athena_11slots.html
-
-https://moxich-code.github.io/Athena75-moregifs/athena_15slots.html
+## Firmware Downloads (GitHub Releases)
+Download the `.uf2` firmware files from the **[Latest Release](https://github.com)**:
+* **`athena_11slots_fw.uf2`** — 11 Slots (`GIF0`–`GIF10`)
+* **`athena_15slots_fw.uf2`** — 15 Slots (`GIF0`–`GIF14`)
+* **`athena_stock_fw.uf2`** — Original 6-slot factory backup (`GIF0`–`GIF5`)
 
 ---
 
