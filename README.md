@@ -57,7 +57,7 @@ Mods just rearrange the memory table to 1024kb or 768kb per gif and modify the w
 
 ## Technical Details (Flash Memory Map)
 
-The Athena keyboards use a single **RP2040** with **16 MB (`128 Mb`)** of XIP SPI flash (`0x10000000`–`0x11000000`). The first 4 MB holds the Vial-QMK + Quantum Painter firmware, leaving **12 MB** for GIF storage:
+Athena keyboards use a single **RP2040** with **16 MB (`128 Mb`)** of XIP SPI flash (`0x10000000`–`0x11000000`). The first 4 MB holds the Vial-QMK + Quantum Painter firmware, leaving **12 MB** for GIF storage:
 
 * **11-Slot Layout:** `0x10400000` to `0x10E00000` (`0x100000` / 1 MB stride)
 * **15-Slot Layout:** `0x10400000` to `0x10F40000` (`0x0C0000` / 768 KB stride)
