@@ -15,7 +15,7 @@ Open the converter matching the firmware flashed on your keyboard:
 
 ## Direct Firmware Downloads
 * **[Download `athena_11slots_fw.uf2`](https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_11slots_fw.uf2)** — 11 Slots (`GIF0`–`GIF10`)
-* **[Download `athena_15slots_fw.uf2`](https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_15slots_fw.uf2** — 15 Slots (`GIF0`–`GIF14`)
+* **[Download `athena_15slots_fw.uf2`](https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_15slots_fw.uf2)** — 15 Slots (`GIF0`–`GIF14`)
 * **[Download `athena_stock_fw.uf2`](https://github.com/moxich-code/Athena75-moregifs/releases/download/1.0.0/athena_stock_fw.uf2)** — Original 6-slot factory backup (`GIF0`–`GIF5`)
 
 ---
