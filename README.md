@@ -43,18 +43,18 @@ The Athena 75 stores animations as uncompressed 128×128 RGB565 QMK Quantum Pain
 ### 1. Flash the Custom Firmware
 1. Unplug your Athena 75.
 2. Hold down the **Esc** key and plug the USB cable back in to enter RP2040 `BOOTSEL` mode (`RPI-RP2` drive appears).
-3. Drag and drop your chosen firmware file (e.g., **`athena_11slots_fw.uf2`**) onto the `RPI-RP2` USB drive.
+3. Drag and drop your chosen firmware file (e.g., **`athena_hotswap_rgb_11slots_fw.uf2`**) onto the `RPI-RP2` USB drive.
 4. The keyboard will automatically reboot with the expanded slot table active.
 
 ### 2. Convert & Upload GIFs
-1. Open the matching HTML converter (e.g., **`athena_11slots.html`**) in any modern browser.
+1. Open the matching HTML converter (e.g., **`athena_hotswap_rgb_11slots.html`**) in any modern browser.
 2. Select a `.gif` file, crop and convert it to `.uf2` file.
 3. Check the downloaded `.uf2` file size against the table above (2048kb for 11 slots/1536kb for 15 slots) so it does not overwrite the next slot.
 4. Put the keyboard into `BOOTSEL` mode (hold **Esc** while plugging in) and drag the generated `.uf2` file onto the `RPI-RP2` drive.
 
 ### Restoring Stock Firmware
 1. Enter `BOOTSEL` mode (hold **Esc** while plugging in).
-2. Drag and drop **`athena_stock_fw.uf2`** onto the `RPI-RP2` drive.
+2. Drag and drop **`athena_hotswap_rgb_stock_fw.uf2`** onto the `RPI-RP2` drive.
 
 ---
 
