@@ -12,8 +12,8 @@ I've tried to get even more GIF slots into it, but 70% of the converted gifs tha
 
 ## Live Web Converters
 Open the converter matching the firmware flashed on your keyboard:
-* **[Open 11-Slot GIF Converter (`GIF0`–`GIF10`)](https://moxich-code.github.io/Athena75-moregifs/athena_11slots.html)** — *(1 MB / slot, up to 31 frames)*
-* **[Open 15-Slot GIF Converter (`GIF0`–`GIF14`)](https://moxich-code.github.io/Athena75-moregifs/athena_15slots.html)** — *768 KB / slot, up to 23 frames*
+* **[Open 11-Slot GIF Converter (`GIF0`–`GIF10`)](https://moxich-code.github.io/Athena-moregifs/athena_11slots.html)** — *(1 MB / slot, up to 31 frames)*
+* **[Open 15-Slot GIF Converter (`GIF0`–`GIF14`)](https://moxich-code.github.io/Athena-moregifs/athena_15slots.html)** — *768 KB / slot, up to 23 frames*
 
 ---
 
