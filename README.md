@@ -298,6 +298,7 @@ if __name__ == "__main__":
 
 </details>
 
+![Script](https://github.com/moxich-code/Athena-moregifs/blob/main/Script.JPG)
 
 ### How to Run the script
 1. Build the script using the source code above.
