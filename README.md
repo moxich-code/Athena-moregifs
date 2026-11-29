@@ -46,7 +46,7 @@ Slots 0–15 save and reload properly after unplugging your keyboard, whereas sl
 
 ### Requirements
 * **Python 3.8+**
-* One of the stock firmware `.uf2` files from the **[Releases Page](https://github.com)** (or from [KBDfans](https://kbdfans.com/apps/kbd-notify/faq-downloads#download-firmware)) placed in the same folder as the script:
+* One of the stock firmware `.uf2` files from the **[Releases Page](https://github.com/moxich-code/Athena-moregifs/releases)** (or from [KBDfans](https://kbdfans.com/apps/kbd-notify/faq-downloads#download-firmware)) placed in the same folder as the script:
   * **Athena 75 RGB:** `athena75_rgb_stock.uf2` or `kbdfans_athena75_rgb_vial.uf2`
   * **Athena 75 Non-RGB / Solder:** `athena75_solder_stock.uf2`, or `kbdfans_athena75_vial.uf2`
   * **Athena 1800 RGB:** `athena1800_rgb_stock.uf2`, or `kbdfans_athena1800_rgb_vial.uf2`
