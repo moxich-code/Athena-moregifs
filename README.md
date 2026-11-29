@@ -43,7 +43,7 @@ Slots 0–15 save and reload properly after reboot, whereas slots 16–20 wrap a
 
 ## Custom Slot Layout Builder Script
 
-![Script](https://github.com/moxich-code/Athena-moregifs/blob/main/Script.JPG)
+![Script](https://github.com/moxich-code/Athena-moregifs/blob/main/Script.jpg)
 
 ### Requirements
 * **Python 3.8+**
