@@ -15,11 +15,10 @@ Open the converter matching the firmware flashed on your keyboard:
 
 ## Slot Overview & Size Limits
 
-The Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantum Painter (`QGF`) frames (`32 KB` per frame).
-Stock firmware allocates 1024kb for GIF0 (capslock) and 2048kb for each one of the other 5 gifs. On top of that there were another unused 2048kb of memory.
-Considering that all GIFs are displayed on a 0.8 inch 128x128 LCD screen, allocating this much space for each slot felt wasteful.
-Mods just rearrange the memory table to 1024kb or 768kb per slot and modify the wrap around to 10 and 14.
-Total amount of usable memory is 12,288kb. You can add more GIF slots by optimising memory table relative to the size of each GIF in your collection by creating custom sized slots using Custom Slot Layout Builder Script.
+Athena keyboards use a single **RP2040** with **16 MB (`128 Mb`)** of XIP SPI flash (`0x10000000`–`0x11000000`). The first 4 MB holds the Vial-QMK + Quantum Painter firmware, leaving **12 MB** for GIF storage:
+
+* **11-Slot Layout:** `0x10400000` to `0x10E00000` (`0x100000` / 1 MB stride)
+* **15-Slot Layout:** `0x10400000` to `0x10F40000` (`0x0C0000` / 768 KB stride)
 
 | Firmware Version | Total Slots | Caps Lock / Typing | Standard Cycle Slots | Flash Size / Slot | Max `.uf2` File Size | Max Frames |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -30,6 +29,16 @@ Total amount of usable memory is 12,288kb. You can add more GIF slots by optimis
 * **`GIF0_CapsLock`:** Displays automatically when Caps Lock is active.
 * **`GIF1_Typing`:** Displays and scales playback speed while typing.
 * **`GIF2` and above:** Standard idle animations cycled via the badge key or `LShift + RShift + G`.
+
+Athena keyboards store animations as uncompressed 128×128 RGB565 QMK Quantum Painter (`QGF`) frames (`32 KB` per frame).
+Stock firmware allocates 1024kb for GIF0 (capslock) and 2048kb for each one of the other 5 gifs. On top of that there were another unused 2048kb of memory.
+Considering that all GIFs are displayed on a 0.8 inch 128x128 LCD screen, allocating this much space for each one felt wasteful.
+
+Mods just rearrange the memory table to 1024kb or 768kb per slot and modify the wrap around to 10 and 14.
+You can add more GIF slots by optimising memory table relative to the size of each GIF in your collection by creating custom sized slots using **Custom Slot Layout Builder Script.**
+
+If you create more than 16 slots the keyboard will wrap around on reboot on slots past 15 because it can't store more that 16 values in 4-bit EEPROM bitfield.
+Slots 0–15 save and reload properly after unplugging your keyboard, whereas slots 16–20 wrap around on reboot (GIF 16 resets to GIF 0, GIF 17 to GIF 1, etc.).
 
 ---
 
