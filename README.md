@@ -1,6 +1,6 @@
 # Athena-moregifs
-Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena75/Athena1800** keyboards that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip. 
 Python script to make custom amount of GIF slots with specific sizes.
+Custom patched RP2040 firmwares and matching web converters for the **KBDfans Athena75/Athena1800** keyboards that expand the built-in LCD GIF storage from the factory **6 slots** (`GIF0`–`GIF5`) up to **11, or 15 slots** by utilizing the full 16 MB onboard flash chip. 
 
 > **Disclaimer:** Flashing custom firmware is done at your own risk. **Only tested on Athena75 hotswap rgb version.**
 
