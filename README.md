@@ -44,6 +44,8 @@ Slots 0–15 save and reload properly after unplugging your keyboard, whereas sl
 
 ## Custom Slot Layout Builder Script
 
+![Script](https://github.com/moxich-code/Athena-moregifs/blob/main/Script.JPG)
+
 ### Requirements
 * **Python 3.8+**
 * One of the stock firmware `.uf2` files from the **[Releases Page](https://github.com/moxich-code/Athena-moregifs/releases)** (or from [KBDfans](https://kbdfans.com/apps/kbd-notify/faq-downloads#download-firmware)) placed in the same folder as the script:
@@ -52,6 +54,7 @@ Slots 0–15 save and reload properly after unplugging your keyboard, whereas sl
   * **Athena 1800 RGB:** `athena1800_rgb_stock.uf2`, or `kbdfans_athena1800_rgb_vial.uf2`
   * **Athena 1800 Non-RGB / Solder:** `athena1800_solder_stock.uf2`, or `kbdfans_athena1800_vial.uf2`
 * **`athena_11slots.html`** (or `athena_15slots.html`) in the same folder to serve as the HTML template.
+
 
 <details>
 <summary>Click to view source code for the Custom Slot Layout Builder Script</summary>
@@ -298,7 +301,6 @@ if __name__ == "__main__":
 
 </details>
 
-![Script](https://github.com/moxich-code/Athena-moregifs/blob/main/Script.JPG)
 
 ### How to Run the script
 1. Build the script using the source code above.
