@@ -300,10 +300,11 @@ if __name__ == "__main__":
 
 
 ### How to Run the script
-1. Open a terminal/PowerShell in the folder containing the script, stock `.uf2`, and `.html` template.
-2. Run the script.
-3. Enter your desired **number of slots (`2`–`16`)** and choose either **equal sizes** or **custom KB per slot** (every slot size must be a multiple of `4 KB`, and total flash cannot exceed `12,288 KB` / `12 MB`).
-4. The script outputs:
+1. Build the script using the source code above.
+2. Open a terminal/PowerShell in the folder containing the script, stock `.uf2`, and `.html` template.
+3. Run the script.
+4. Enter your desired **number of slots (`2`–`16`)** and choose either **equal sizes** or **custom KB per slot** (every slot size must be a multiple of `4 KB`, and total flash cannot exceed `12,288 KB` / `12 MB`).
+5. The script outputs:
    * `<pcb>_<N>slots_custom_fw.uf2` — Your custom patched firmware ready to flash in `BOOTSEL` mode.
    * `athena_<N>slots_custom.html` — Your custom web converter with each slot button labeled with its exact `.uf2` size limit.
 
