@@ -38,7 +38,7 @@ Mods just rearrange the memory table to 1024kb or 768kb per slot and modify the 
 You can add more GIF slots by optimising memory table relative to the size of each GIF in your collection by creating custom sized slots using **Custom Slot Layout Builder Script.**
 
 If you create more than 16 slots the keyboard will wrap around on reboot on slots past 15 because it can't store more that 16 values in 4-bit EEPROM bitfield.
-Slots 0–15 save and reload properly after unplugging your keyboard, whereas slots 16–20 wrap around on reboot (GIF 16 resets to GIF 0, GIF 17 to GIF 1, etc.).
+Slots 0–15 save and reload properly after reboot, whereas slots 16–20 wrap around on reboot (GIF 16 resets to GIF 0, GIF 17 to GIF 1, etc.).
 
 ---
 
